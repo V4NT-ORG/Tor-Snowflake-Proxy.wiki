@@ -1,1 +1,1 @@
-Welcome to the Tor-Snowflake-Proxy wiki!
+Help people fight censorship from their Governments with Tor Snowflake Standalone Proxy
